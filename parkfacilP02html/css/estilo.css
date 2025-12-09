@@ -1,0 +1,139 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #0d1b2a, #1b263b);
+    color: #e0e1dd;
+}
+
+.container {
+    width: 380px;
+    margin: 60px auto;
+    background: #1e1e1e;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #000000aa;
+}
+
+h1, h2 {
+    text-align: center;
+    color: #4ea8de;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border-radius: 6px;
+    border: none;
+    background: #2e2e2e;
+    color: #e0e1dd;
+}
+
+button {
+    width: 100%;
+    margin-top: 18px;
+    padding: 12px;
+    background: #4ea8de;
+    border: none;
+    border-radius: 6px;
+    color: #000;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #3a8dbc;
+}
+
+#resultado {
+    margin-top: 20px;
+    font-size: 18px;
+    text-align: center;
+    padding: 12px;
+    background: #2b2b2b;
+    border-radius: 6px;
+    display: none;
+}
+
+.mensalista-label {
+    margin-top: 18px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+/* Paleta: azul, preto, cinza */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #0d1b2a, #1b263b);
+    color: #e0e1dd;
+}
+
+.container {
+    width: 380px;
+    margin: 60px auto;
+    background: #1e1e1e;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #000000aa;
+}
+
+h1, h2 {
+    text-align: center;
+    color: #4ea8de;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border-radius: 6px;
+    border: none;
+    background: #2e2e2e;
+    color: #e0e1dd;
+}
+
+button {
+    width: 100%;
+    margin-top: 18px;
+    padding: 12px;
+    background: #4ea8de;
+    border: none;
+    border-radius: 6px;
+    color: #000;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #3a8dbc;
+}
+
+#resultado {
+    margin-top: 20px;
+    font-size: 18px;
+    text-align: center;
+    padding: 12px;
+    background: #2b2b2b;
+    border-radius: 6px;
+    display: none;
+}
+
+.mensalista-label {
+    margin-top: 18px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
